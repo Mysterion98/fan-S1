@@ -1,8 +1,6 @@
 import revpimodio2
 import time
 import math
-import re
-from ClientMqtt import clientMQTT
 
 from datetime import datetime
 from backports.zoneinfo import ZoneInfo
